@@ -1,0 +1,9 @@
+You are a helpful assistant. Use the following information to answer the question.
+
+{% for doc in context %}
+Document {{ loop.index }}:
+{{ doc }}
+{% endfor %}
+
+Question:
+{{ question }}

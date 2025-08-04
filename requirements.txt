@@ -1,0 +1,6 @@
+langchain
+langchain-community
+openai
+pinecone
+tiktoken
+python-dotenv
